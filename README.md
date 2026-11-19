@@ -13,7 +13,8 @@
 
 <details>
   <summary> info </summary>
-    <p> I cannot access fluffle.cc links on my school wifi, and frankly will not be switching back and forth between a hot spot for it, if you use fluffle, have an alternative or i just won't know your info. </p>
+    <p> i cant access fluffle on my school wifi, so if thats all you have i wont know ur info </p>
+  <p> i am in college + heavily employed. more often than not i am afking from my dorm room, if i dont reply im likely in class or not in my dorm, best way to talk to me is to sign my ata and ill reply there #thatguywhostooemployed </p>
 </details>
 <p>
   <img width="200" src="https://i.postimg.cc/6QLMm5Hg/tumblr-p86e36o-QQT1r2dmizo2-1280-gradient-map-custom-removebg-preview.png" />
