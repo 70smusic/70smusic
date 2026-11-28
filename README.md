@@ -3,7 +3,7 @@
   <img src="https://i.postimg.cc/904SKHwC/tumblr-d662ec642c0a5838e45416780c83f55e-3f07e730-2048-gradient-map-custom.png">
  
   <img width="120" src="https://komarev.com/ghpvc/?username=70smusic&color=221213&base=5000"> 
-<p> decorate my <a href="https://decomytree.net/t/3PDyqF"> tree</a> </p>
+
 
 <details>
     <summary>awards</summary>
