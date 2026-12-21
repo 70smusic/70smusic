@@ -39,3 +39,4 @@ talk 2 me to get to know me <br>
   <img src="https://file.garden/aU4hh4V5_n1pLO3P/tumblr_0b03b844f15d3df845c097c870583ffd_4823fbd6_1280-gradient-map-custom.png" width="40" alt="flower">
          <br>  
            <img align="center" src="https://file.garden/aU4hh4V5_n1pLO3P/forgit.png" width="400px">
+             <img width="120" src="https://komarev.com/ghpvc/?username=70smusic&color=853549&base=5000"> 
