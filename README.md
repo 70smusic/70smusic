@@ -1,40 +1,41 @@
-
-<div align="center"> 
-  <img src="https://i.postimg.cc/904SKHwC/tumblr-d662ec642c0a5838e45416780c83f55e-3f07e730-2048-gradient-map-custom.png">
- 
-  <img width="120" src="https://komarev.com/ghpvc/?username=70smusic&color=221213&base=5000"> 
-
-<p> color my <a href="https://colormytree.me/2026/01M8TAJA4N6DVYMP6H3DDC00X4"> tree </a> </p>
-
-<details>
-    <summary>awards</summary>
 <div align="center">
-  <p> <p> thank u ! <a href="https://github.com/pt-of-awesomeness"> pt-of-awesomeness</a>, <a href="https://github.com/pt-hall-of-media"> hall of media</a>, <a href="https://github.com/pt-walk-of-fame"> walk of fame </a>, <a href="https://github.com/ponytowncosplayers"> pt cosplayers </a>,  <a href="https://github.com/ponytownsapphicawards"> tony stark's n1 fan</a></p>
-</p>
-</details>
-
-<details>
-  <summary> info </summary>
-    <p> i cant access fluffle on my school wifi, so if thats all you have i wont know ur info </p>
-  <p> i am in college + heavily employed. more often than not i am afking from my dorm room, if i dont reply im likely in class or not in my dorm, best way to talk to me is to sign my ata and ill reply there #thatguywhostooemployed </p>
-</details>
-<p>
-  <img width="200" src="https://i.postimg.cc/6QLMm5Hg/tumblr-p86e36o-QQT1r2dmizo2-1280-gradient-map-custom-removebg-preview.png" />
-</p>
-
-[<img width="85" height="85" src="https://i.postimg.cc/yd1L44tC/rentry-gradient-map-custom-(1).png"/>](https://rentry.co/robodon) [<img width="85" height="85" src="https://i.postimg.cc/XJjsSSm4/prn-cc-gradient-map-custom-(1).png"/>](https://pronouns.cc/@70smusic) [<img width="85" height="85" src="https://i.postimg.cc/TwdtMMFX/ata-gradient-map-custom-(1).png"/>](https://70smusic.atabook.org/) [<img width="85" height="85" src="https://i.postimg.cc/j5xM0093/straw-gradient-map-custom-(1).png"/>](https://70smusic.straw.page/) [<img width="85" height="85" src="https://i.postimg.cc/yd1L44t8/reespri-gradient-map-custom-(1).png"/>](https://repris.org/jackabbot)
+  
+ <!-- play with this -->
+<img src="https://typingsvg.vercel.app/api/svg?backgroundOpacity=0&border=false&cursorStyle=underline&lines=%5B%7B%22text%22%3A%22has+he+lost+his+mind%3F%22%2C%22font%22%3A%22Aldrich%22%2C%22color%22%3A%22%23e88d77%22%2C%22fontSize%22%3A20%2C%22typingSpeed%22%3A0.25%2C%22deleteSpeed%22%3A0.125%7D%2C%7B%22text%22%3A%22can+he+see%2C+or+is+he+blind%3F%22%2C%22font%22%3A%22Aldrich%22%2C%22color%22%3A%22%23c5636b%22%2C%22fontSize%22%3A20%2C%22typingSpeed%22%3A0.25%2C%22deleteSpeed%22%3A0.2%7D%2C%7B%22text%22%3A%22can+we+walk+at+all%3F%22%2C%22font%22%3A%22Aldrich%22%2C%22color%22%3A%22%23e88d77%22%2C%22fontSize%22%3A20%2C%22typingSpeed%22%3A0.25%2C%22deleteSpeed%22%3A0.2%7D%2C%7B%22text%22%3A%22or+if+he+moves%2C+will+he+fall%3F%22%2C%22font%22%3A%22Aldrich%22%2C%22color%22%3A%22%23c5636b%22%2C%22fontSize%22%3A20%2C%22typingSpeed%22%3A0.25%2C%22deleteSpeed%22%3A0.2%7D%5D" width=450px/></a>
 
 
 
+ <table border="0" align="left">
+    <tr align="center"></tr>
+      <th>
+           <br>  
+          <img src="https://file.garden/aU4hh4V5_n1pLO3P/rhodetony-gradient-map-custom.png" height="150px">
+<br>
+             <br>
+    $\color{#e58388}{\textsf{hai, im}}$ $\color{#dbe1f3}{\textsf{sev!}}$ <br>
+    $\color{#dbe1f3}{\textsf{ it/its }}$ $\color{#e16e74}{\textsf{prns almost exclusively }}$ <br>
+     $\color{#ba4554}{\textsf{incredibly asocial, usually at comic area}}$ <br>
+    $\color{#9c3e55}{\textsf{often afk, w2i}}$ <br>
 
-<details>
-    <summary>my friends & lovemail</summary>
-<div align="center">
-  <p> pfo i love u so much</p>
-    <p> <a href="https://70sfriends.straw.page/">  pics </a> </p>
-    <p> <a href="https://70slovemail.straw.page/"> lovemail </a> </p>
-  </div>
-</details>
 
-<img src="https://i.postimg.cc/cCKj2GtZ/tumblr-5fba4dbcd7af621a8a62b1cb58cd2917-91513535-2048-gradient-map-custom.png">
-</div>
+        
+   <a href="https://rentry.co/robodon"> 1 </a> <a href="https://70smusic.straw.page/"> 2 </a> <a href="https://repris.org/jackabbot"> 3 </a> <a href="https://pronouns.cc/@70smusic"> 4 </a> <a href="https://70smusic.atabook.org/"> 5 </a>
+        <br>
+        <details>
+          <summary> about </summary>
+incase you dont feel like clicking on the links, <br>
+im a tfemmasc lesbian, syshost, <br>
+extremely mentally + physically ill along with <br>
+being an employed college student so im usually afk. <br>
+i stick by my party & close friends <br>
+talk 2 me to get to know me <br>
+  </th>
+  </table>
+
+   <br>
+<img src="https://file.garden/aU4hh4V5_n1pLO3P/tumblr_0b03b844f15d3df845c097c870583ffd_4823fbd6_1280-gradient-map-custom.png" width="40" alt="flower">
+
+  <img align="center" src="https://file.garden/aU4hh4V5_n1pLO3P/tumblr_f09ffa7298b2f133c7c7e28bf3275d0a_45795939_500-gradient-map-custom.png" alt="otasune carry" height="90px" title="cannon events in mg1">
+  <img src="https://file.garden/aU4hh4V5_n1pLO3P/tumblr_0b03b844f15d3df845c097c870583ffd_4823fbd6_1280-gradient-map-custom.png" width="40" alt="flower">
+         <br>  
+           <img align="center" src="https://file.garden/aU4hh4V5_n1pLO3P/forgit.png" width="400px">
