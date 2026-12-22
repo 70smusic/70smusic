@@ -3,9 +3,12 @@
  <!-- play with this -->
 <img src="https://typingsvg.vercel.app/api/svg?backgroundOpacity=0&border=false&cursorStyle=underline&lines=%5B%7B%22text%22%3A%22has+he+lost+his+mind%3F%22%2C%22font%22%3A%22Aldrich%22%2C%22color%22%3A%22%23e88d77%22%2C%22fontSize%22%3A20%2C%22typingSpeed%22%3A0.25%2C%22deleteSpeed%22%3A0.125%7D%2C%7B%22text%22%3A%22can+he+see%2C+or+is+he+blind%3F%22%2C%22font%22%3A%22Aldrich%22%2C%22color%22%3A%22%23c5636b%22%2C%22fontSize%22%3A20%2C%22typingSpeed%22%3A0.25%2C%22deleteSpeed%22%3A0.2%7D%2C%7B%22text%22%3A%22can+we+walk+at+all%3F%22%2C%22font%22%3A%22Aldrich%22%2C%22color%22%3A%22%23e88d77%22%2C%22fontSize%22%3A20%2C%22typingSpeed%22%3A0.25%2C%22deleteSpeed%22%3A0.2%7D%2C%7B%22text%22%3A%22or+if+he+moves%2C+will+he+fall%3F%22%2C%22font%22%3A%22Aldrich%22%2C%22color%22%3A%22%23c5636b%22%2C%22fontSize%22%3A20%2C%22typingSpeed%22%3A0.25%2C%22deleteSpeed%22%3A0.2%7D%5D" width=450px/></a>
 
+
 <a href="https://colormytree.me/2026/01M8TAJA4N6DVYMP6H3DDC00X4"> color my tree </a>
-
-
+         
+             
+             
+  <img width="120" src="https://komarev.com/ghpvc/?username=70smusic&color=853549&base=5000"> 
  <table border="0" align="left">
     <tr align="center"></tr>
       <th>
@@ -40,4 +43,3 @@ talk 2 me to get to know me <br>
   <img src="https://file.garden/aU4hh4V5_n1pLO3P/tumblr_0b03b844f15d3df845c097c870583ffd_4823fbd6_1280-gradient-map-custom.png" width="40" alt="flower">
          <br>  
            <img align="center" src="https://file.garden/aU4hh4V5_n1pLO3P/forgit.png" width="400px">
-             <img width="120" src="https://komarev.com/ghpvc/?username=70smusic&color=853549&base=5000"> 
