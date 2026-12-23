@@ -16,7 +16,7 @@
           <img src="https://file.garden/aU4hh4V5_n1pLO3P/rhodetony-gradient-map-custom.png" height="150px">
 <br>
              <br>
-   <em>!</em>$\color{#e58388}{\textsf{hai, im}}$ $\color{#dbe1f3}{\textsf{sev!}}$ <br> 
+   <em>!</em> $\color{#e58388}{\textsf{hai, im}}$ $\color{#dbe1f3}{\textsf{sev!}}$ <br> 
     $\color{#dbe1f3}{\textsf{ it/its }}$ $\color{#e16e74}{\textsf{prns almost exclusively }}$ <br>
      $\color{#ba4554}{\textsf{incredibly asocial, usually at comic area}}$ <br>
     $\color{#9c3e55}{\textsf{often afk, w2i}}$ <br>
